@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local model files (multi-GB)
+ai/models/
+
+# One-off migration backup
+.migration-backup/
+
+# User conversations and runtime settings
+bohrium/data/conversations/
+
+# Sandbox contents are user projects; keep only the directory skeleton
+workspace/*
+!workspace/.gitkeep
+!workspace/sandbox/
+workspace/sandbox/*
+!workspace/sandbox/.gitkeep
+!workspace/sandbox/projects/
+workspace/sandbox/projects/*
+!workspace/sandbox/projects/.gitkeep
+!workspace/sandbox/tests/
+workspace/sandbox/tests/*
+!workspace/sandbox/tests/.gitkeep
+!workspace/sandbox/temporary/
+workspace/sandbox/temporary/*
+!workspace/sandbox/temporary/.gitkeep
+
+# Local logs
+*.log
