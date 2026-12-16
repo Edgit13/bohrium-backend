@@ -58,6 +58,22 @@ Health/status check:
 curl http://127.0.0.1:9932/api/v1/status
 ```
 
+Control both services (uses `~/.local/state/bohrium` for logs and PID files):
+
+```sh
+./scripts/bohrium-control.sh start
+./scripts/bohrium-control.sh status
+./scripts/bohrium-control.sh logs
+./scripts/bohrium-control.sh stop
+```
+
+`BOHRIUM_BACKEND`, `BOHRIUM_PYTHON`, `BOHRIUM_MODEL_FILE` and
+`BOHRIUM_STATE_DIR` can override the defaults.
+
+The desktop client lives at
+[`Edgit13/bohrium-desktop`](https://github.com/Edgit13/bohrium-desktop); its
+`install.sh` can install a `bohrium-control` wrapper for this backend.
+
 ## Tests
 
 ```sh
